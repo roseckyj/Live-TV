@@ -3,6 +3,13 @@
 module.exports = [
     {
         name: "Prima",
+        tvgName: "Prima",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-cz.png",
+        tvgId: "4-prima",
+        tvgChno: "15",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p111013",
@@ -10,6 +17,13 @@ module.exports = [
     },
     {
         name: "PrimaCool",
+        tvgName: "Prima Cool",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-cool-cz.png",
+        tvgId: "220-prima-cool",
+        tvgChno: "22",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p111014",
@@ -17,6 +31,13 @@ module.exports = [
     },
     {
         name: "PrimaZoom",
+        tvgName: "Prima Zoom",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-zoom-cz.png",
+        tvgId: "708-prima-zoom",
+        tvgChno: "17",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p111015",
@@ -24,6 +45,13 @@ module.exports = [
     },
     {
         name: "PrimaLove",
+        tvgName: "Prima Love",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-love-cz.png",
+        tvgId: "496-prima-love",
+        tvgChno: "18",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p111016",
@@ -31,6 +59,13 @@ module.exports = [
     },
     {
         name: "PrimaMax",
+        tvgName: "Prima MAX",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-max-cz.png",
+        tvgId: "1122-prima-max",
+        tvgChno: "21",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p111017",
@@ -38,6 +73,13 @@ module.exports = [
     },
     {
         name: "PrimaKrimi",
+        tvgName: "Prima Krimi",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-krimi-cz.png",
+        tvgId: "1196-prima-krimi",
+        tvgChno: "20",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p432829",
@@ -45,6 +87,13 @@ module.exports = [
     },
     {
         name: "PrimaNews",
+        tvgName: "CNN Prima News",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cnn-prima-news-cz.png",
+        tvgId: "1338-cnn-prima-news",
+        tvgChno: "16",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p650443",
@@ -52,6 +101,13 @@ module.exports = [
     },
     {
         name: "PrimaStar",
+        tvgName: "Prima STAR",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-star-cz.png",
+        tvgId: "1513-prima-star",
+        tvgChno: "19",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p846043",
@@ -59,6 +115,13 @@ module.exports = [
     },
     {
         name: "PrimaShow",
+        tvgName: "Prima Show",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-show-cz.png",
+        tvgId: "15292-prima-show",
+        tvgChno: "23",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "prima",
         id: "id-p899572",
@@ -67,6 +130,13 @@ module.exports = [
 
     {
         name: "Nova",
+        tvgName: "TV Nova Ⓢ",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png",
+        tvgId: "1-nova",
+        tvgChno: "8",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "nova",
         id: "nova-",
@@ -74,6 +144,13 @@ module.exports = [
     },
     {
         name: "NovaFun",
+        tvgName: "Nova Fun",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-fun-cz.png",
+        tvgId: "707-nova-fun",
+        tvgChno: "11",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "nova",
         id: "nova-2-",
@@ -81,6 +158,13 @@ module.exports = [
     },
     {
         name: "NovaLady",
+        tvgName: "Nova Lady",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png",
+        tvgId: "15290-nova-lady",
+        tvgChno: "13",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "nova",
         id: "nova-lady-",
@@ -88,6 +172,13 @@ module.exports = [
     },
     {
         name: "NovaGold",
+        tvgName: "Nova Gold",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-gold-cz.png",
+        tvgId: "NovaGold.cz",
+        tvgChno: "12",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "nova",
         id: "nova-gold-",
@@ -95,6 +186,13 @@ module.exports = [
     },
     {
         name: "NovaCinema",
+        tvgName: "Nova Cinema",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png",
+        tvgId: "132-nova-cinema",
+        tvgChno: "9",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "nova",
         id: "nova-cinema-",
@@ -102,6 +200,13 @@ module.exports = [
     },
     {
         name: "NovaAction",
+        tvgName: "Nova Action",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-action-cz.png",
+        tvgId: "677-nova-action",
+        tvgChno: "10",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "nova",
         id: "nova-action-",
@@ -109,20 +214,112 @@ module.exports = [
     },
     {
         name: "Nova TN Live",
+        tvgName: "TN Live",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png",
+        tvgId: "tnlive-cz-1",
+        tvgChno: "14",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "nova",
         id: "tnlive",
         referer: "https://mediatn.cms.nova.cz/",
     },
 
-    { name: "CT1", group: "CZ", fetcher: "ct", id: "CH_1", referer: "" },
-    { name: "CT2", group: "CZ", fetcher: "ct", id: "CH_2", referer: "" },
-    { name: "CT24", group: "CZ", fetcher: "ct", id: "CH_24", referer: "" },
-    { name: "CTsport", group: "CZ", fetcher: "ct", id: "CH_4", referer: "" },
-    { name: "CT_D", group: "CZ", fetcher: "ct", id: "CH_5", referer: "" },
-    { name: "CTart", group: "CZ", fetcher: "ct", id: "CH_6", referer: "" },
+    {
+        name: "CT1",
+        tvgName: "ČT1",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct1-cz.png",
+        tvgId: "2-ct1",
+        tvgChno: "1",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
+        group: "CZ",
+        fetcher: "ct",
+        id: "CH_1",
+        referer: "",
+    },
+    {
+        name: "CT2",
+        tvgName: "ČT2",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct2-cz.png",
+        tvgId: "3-ct2",
+        tvgChno: "2",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
+        group: "CZ",
+        fetcher: "ct",
+        id: "CH_2",
+        referer: "",
+    },
+    {
+        name: "CT24",
+        tvgName: "ČT24",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct24-cz.png",
+        tvgId: "65-ct24",
+        tvgChno: "3",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
+        group: "CZ",
+        fetcher: "ct",
+        id: "CH_24",
+        referer: "",
+    },
+    {
+        name: "CTsport",
+        tvgName: "ČT sport",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png",
+        tvgId: "73-ct-sport",
+        tvgChno: "4",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
+        group: "CZ",
+        fetcher: "ct",
+        id: "CH_4",
+        referer: "",
+    },
+    {
+        name: "CT_D",
+        tvgName: "ČT :D",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png",
+        tvgId: "805-ct-:d",
+        tvgChno: "5",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
+        group: "CZ",
+        fetcher: "ct",
+        id: "CH_5",
+        referer: "",
+    },
+    {
+        name: "CTart",
+        tvgName: "ČT art",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-art-cz.png",
+        tvgId: "804-ct-art",
+        tvgChno: "6",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
+        group: "CZ",
+        fetcher: "ct",
+        id: "CH_6",
+        referer: "",
+    },
     {
         name: "ČT sport Plus",
+        tvgName: "ČT sport Plus",
+        tvgLogo:
+            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png",
+        tvgId: "",
+        tvgChno: "7",
+        tvgCountry: "CZ",
+        groupTitle: "Czech Republic",
         group: "CZ",
         fetcher: "ct",
         id: "CH_25",

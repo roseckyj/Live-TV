@@ -30,13 +30,25 @@ app.get("/m3u", async (req, res) => {
     const results = await Promise.all(promises);
     for (const r of results) {
         if (!r) continue;
-        // Escape quotes in name
-        const name = r.ch.name.replace(/"/g, '\\"');
-        const tvgId = r.ch.id;
-        const group = r.ch.group || "";
-        lines.push(
-            `#EXTINF:-1 tvg-id="${tvgId}" group-title="${group}",${name}`,
-        );
+        const ch = r.ch;
+        // Escape quotes
+        const name = ch.name.replace(/"/g, '\\"');
+        const tvgName = (ch.tvgName || ch.name).replace(/"/g, '\\"');
+        const tvgLogo = ch.tvgLogo || "";
+        const tvgId = ch.tvgId || ch.id || "";
+        const tvgChno = ch.tvgChno || "";
+        const tvgCountry = ch.tvgCountry || "";
+        const group = ch.groupTitle || ch.group || "";
+
+        const attrs = [];
+        if (tvgName) attrs.push(`tvg-name="${tvgName}"`);
+        if (tvgLogo) attrs.push(`tvg-logo="${tvgLogo}"`);
+        if (tvgId) attrs.push(`tvg-id="${tvgId}"`);
+        if (tvgChno) attrs.push(`tvg-chno="${tvgChno}"`);
+        if (tvgCountry) attrs.push(`tvg-country="${tvgCountry}"`);
+        if (group) attrs.push(`group-title="${group}"`);
+
+        lines.push(`#EXTINF:-1 ${attrs.join(" ")} ,${name}`);
         lines.push(r.url);
     }
 
