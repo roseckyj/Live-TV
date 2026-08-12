@@ -14,10 +14,10 @@ const fetcherMap = {
 
 // Helper to find channel by name
 function findChannel(name) {
-    return channels.find((ch) => ch.name.toLowerCase() === name.toLowerCase());
+    return channels.find((ch) => ch.tvgId.toLowerCase() === name.toLowerCase());
 }
 
-// Stream endpoint - fetches actual stream URL on demand
+// Stream endpoint - fetches actual stream URL and forwards playlist with absolute URLs
 app.get("/stream/:channelName", async (req, res) => {
     const channel = findChannel(req.params.channelName);
     if (!channel) {
@@ -30,13 +30,42 @@ app.get("/stream/:channelName", async (req, res) => {
     }
 
     try {
-        const url = await fn(channel.id);
-        if (!url) {
+        const streamUrl = await fn(channel.id);
+        if (!streamUrl) {
             return res.status(500).send("Failed to fetch stream URL");
         }
 
+        // Fetch the playlist
+        const playlistResp = await fetch(streamUrl);
+        if (!playlistResp.ok) {
+            return res.status(500).send("Failed to fetch playlist");
+        }
+
+        const contentType = playlistResp.headers.get("content-type") || "";
+        const playlistText = await playlistResp.text();
+
+        // If MPD (DASH), just forward without modification
+        if (contentType.includes("application/dash+xml") || streamUrl.includes(".mpd")) {
+            res.set("Content-Type", contentType || "application/dash+xml");
+            return res.send(playlistText);
+        }
+
+        // For m3u8, make relative URLs absolute
+        const baseUrl = streamUrl.substring(0, streamUrl.lastIndexOf("/") + 1);
+        const modifiedPlaylist = playlistText.split("\n").map(line => {
+            // Skip m3u8 tags and empty lines
+            if (line.startsWith("#") || line === "" || line.startsWith("http")) {
+                return line;
+            }
+            // Make relative URL absolute
+            if (!line.startsWith("http://") && !line.startsWith("https://")) {
+                return baseUrl + line;
+            }
+            return line;
+        }).join("\n");
+
         res.set("Content-Type", "application/x-mpegurl");
-        res.send(url);
+        res.send(modifiedPlaylist);
     } catch (e) {
         res.status(500).send("Error fetching stream: " + e.message);
     }
@@ -65,7 +94,7 @@ app.get("/m3u", async (req, res) => {
         if (group) attrs.push(`group-title="${group}"`);
 
         // Generate localhost stream link instead of direct URL
-        const streamUrl = `http://localhost:${STREAM_PORT}/stream/${encodeURIComponent(ch.name)}`;
+        const streamUrl = `http://localhost:${STREAM_PORT}/stream/${encodeURIComponent(ch.tvgId)}`;
 
         lines.push(`#EXTINF:-1 ${attrs.join(" ")} ,${name}`);
         lines.push(streamUrl);
