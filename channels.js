@@ -6,7 +6,7 @@ module.exports = [
         tvgName: "Prima",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-cz.png",
-        tvgId: "4-prima",
+        tvgId: "Prima.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -19,7 +19,7 @@ module.exports = [
         tvgName: "Prima Cool",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-cool-cz.png",
-        tvgId: "220-prima-cool",
+        tvgId: "Prima Cool.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -32,7 +32,7 @@ module.exports = [
         tvgName: "Prima Zoom",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-zoom-cz.png",
-        tvgId: "708-prima-zoom",
+        tvgId: "Prima Zoom.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -45,7 +45,7 @@ module.exports = [
         tvgName: "Prima Love",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-love-cz.png",
-        tvgId: "496-prima-love",
+        tvgId: "Prima Love.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -58,7 +58,7 @@ module.exports = [
         tvgName: "Prima MAX",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-max-cz.png",
-        tvgId: "1122-prima-max",
+        tvgId: "Prima MAX.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -71,7 +71,7 @@ module.exports = [
         tvgName: "Prima Krimi",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-krimi-cz.png",
-        tvgId: "1196-prima-krimi",
+        tvgId: "Prima Krimi.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -84,7 +84,7 @@ module.exports = [
         tvgName: "CNN Prima News",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cnn-prima-news-cz.png",
-        tvgId: "1338-cnn-prima-news",
+        tvgId: "CNN Prima News.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -97,7 +97,7 @@ module.exports = [
         tvgName: "Prima STAR",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-star-cz.png",
-        tvgId: "1513-prima-star",
+        tvgId: "Prima STAR.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -110,7 +110,7 @@ module.exports = [
         tvgName: "Prima Show",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-show-cz.png",
-        tvgId: "15292-prima-show",
+        tvgId: "Prima Show.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -124,7 +124,7 @@ module.exports = [
         tvgName: "TV Nova Ⓢ",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png",
-        tvgId: "1-nova",
+        tvgId: "TV Nova Ⓢ.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -137,7 +137,7 @@ module.exports = [
         tvgName: "Nova Fun",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-fun-cz.png",
-        tvgId: "707-nova-fun",
+        tvgId: "Nova Fun.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -150,7 +150,7 @@ module.exports = [
         tvgName: "Nova Lady",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-lady-cz.png",
-        tvgId: "15290-nova-lady",
+        tvgId: "Nova Lady.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -163,7 +163,7 @@ module.exports = [
         tvgName: "Nova Gold",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-gold-cz.png",
-        tvgId: "NovaGold.cz",
+        tvgId: "Nova Gold.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -176,7 +176,7 @@ module.exports = [
         tvgName: "Nova Cinema",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cinema-cz.png",
-        tvgId: "132-nova-cinema",
+        tvgId: "Nova Cinema.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -189,7 +189,7 @@ module.exports = [
         tvgName: "Nova Action",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-action-cz.png",
-        tvgId: "677-nova-action",
+        tvgId: "Nova Action.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -202,7 +202,7 @@ module.exports = [
         tvgName: "TN Live",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/nova-cz.png",
-        tvgId: "tnlive-cz-1",
+        tvgId: "TN Live.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -216,7 +216,7 @@ module.exports = [
         tvgName: "ČT1",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct1-cz.png",
-        tvgId: "2-ct1",
+        tvgId: "ČT1.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -229,7 +229,7 @@ module.exports = [
         tvgName: "ČT2",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct2-cz.png",
-        tvgId: "3-ct2",
+        tvgId: "ČT2.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -242,7 +242,7 @@ module.exports = [
         tvgName: "ČT24",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct24-cz.png",
-        tvgId: "65-ct24",
+        tvgId: "ČT24.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -255,7 +255,7 @@ module.exports = [
         tvgName: "ČT sport",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png",
-        tvgId: "73-ct-sport",
+        tvgId: "ČT sport.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -268,7 +268,7 @@ module.exports = [
         tvgName: "ČT :D",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png",
-        tvgId: "805-ct-:d",
+        tvgId: "ČT :D.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
@@ -281,7 +281,7 @@ module.exports = [
         tvgName: "ČT art",
         tvgLogo:
             "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-art-cz.png",
-        tvgId: "804-ct-art",
+        tvgId: "ČT art.cz",
         tvgCountry: "CZ",
         groupTitle: "Czech Republic",
         group: "CZ",
