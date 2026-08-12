@@ -311,18 +311,4 @@ module.exports = [
         id: "CH_6",
         referer: "",
     },
-    {
-        name: "ČT sport Plus",
-        tvgName: "ČT sport Plus",
-        tvgLogo:
-            "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png",
-        tvgId: "",
-        tvgChno: "7",
-        tvgCountry: "CZ",
-        groupTitle: "Czech Republic",
-        group: "CZ",
-        fetcher: "ct",
-        id: "CH_25",
-        referer: "",
-    },
 ];

@@ -4,6 +4,7 @@ const fetchers = require("./fetchers");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+const STREAM_PORT = process.env.STREAM_PORT || 3210;
 
 const fetcherMap = {
     prima: fetchers.primaFetcher,
@@ -11,26 +12,43 @@ const fetcherMap = {
     ct: fetchers.ctFetcher,
 };
 
+// Helper to find channel by name
+function findChannel(name) {
+    return channels.find(ch => ch.name.toLowerCase() === name.toLowerCase());
+}
+
+// Stream endpoint - fetches actual stream URL on demand
+app.get("/stream/:channelName", async (req, res) => {
+    const channel = findChannel(req.params.channelName);
+    if (!channel) {
+        return res.status(404).send("Channel not found");
+    }
+
+    const fn = fetcherMap[channel.fetcher];
+    if (!fn) {
+        return res.status(500).send("No fetcher for this channel");
+    }
+
+    try {
+        const url = await fn(channel.id);
+        if (!url) {
+            return res.status(500).send("Failed to fetch stream URL");
+        }
+
+        res.set("Content-Type", "application/x-mpegurl");
+        res.send(url);
+    } catch (e) {
+        res.status(500).send("Error fetching stream: " + e.message);
+    }
+});
+
 app.get("/m3u", async (req, res) => {
     const lines = ["#EXTM3U"];
 
-    // Fetch streams in parallel but don't fail whole playlist if some fail
-    const promises = channels.map(async (ch) => {
+    for (const ch of channels) {
         const fn = fetcherMap[ch.fetcher];
-        if (!fn) return null;
-        try {
-            const url = await fn(ch.id);
-            if (!url) return null;
-            return { ch, url };
-        } catch (e) {
-            return null;
-        }
-    });
+        if (!fn) continue;
 
-    const results = await Promise.all(promises);
-    for (const r of results) {
-        if (!r) continue;
-        const ch = r.ch;
         // Escape quotes
         const name = ch.name.replace(/"/g, '\\"');
         const tvgName = (ch.tvgName || ch.name).replace(/"/g, '\\"');
@@ -48,8 +66,11 @@ app.get("/m3u", async (req, res) => {
         if (tvgCountry) attrs.push(`tvg-country="${tvgCountry}"`);
         if (group) attrs.push(`group-title="${group}"`);
 
+        // Generate localhost stream link instead of direct URL
+        const streamUrl = `http://localhost:${STREAM_PORT}/stream/${encodeURIComponent(ch.name)}`;
+
         lines.push(`#EXTINF:-1 ${attrs.join(" ")} ,${name}`);
-        lines.push(r.url);
+        lines.push(streamUrl);
     }
 
     res.set("Content-Type", "application/x-mpegurl");
