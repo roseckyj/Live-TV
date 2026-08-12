@@ -14,7 +14,7 @@ const fetcherMap = {
 
 // Helper to find channel by name
 function findChannel(name) {
-    return channels.find(ch => ch.name.toLowerCase() === name.toLowerCase());
+    return channels.find((ch) => ch.name.toLowerCase() === name.toLowerCase());
 }
 
 // Stream endpoint - fetches actual stream URL on demand
@@ -54,7 +54,6 @@ app.get("/m3u", async (req, res) => {
         const tvgName = (ch.tvgName || ch.name).replace(/"/g, '\\"');
         const tvgLogo = ch.tvgLogo || "";
         const tvgId = ch.tvgId || ch.id || "";
-        const tvgChno = ch.tvgChno || "";
         const tvgCountry = ch.tvgCountry || "";
         const group = ch.groupTitle || ch.group || "";
 
@@ -62,7 +61,6 @@ app.get("/m3u", async (req, res) => {
         if (tvgName) attrs.push(`tvg-name="${tvgName}"`);
         if (tvgLogo) attrs.push(`tvg-logo="${tvgLogo}"`);
         if (tvgId) attrs.push(`tvg-id="${tvgId}"`);
-        if (tvgChno) attrs.push(`tvg-chno="${tvgChno}"`);
         if (tvgCountry) attrs.push(`tvg-country="${tvgCountry}"`);
         if (group) attrs.push(`group-title="${group}"`);
 
